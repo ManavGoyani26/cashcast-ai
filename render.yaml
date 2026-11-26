@@ -2,6 +2,7 @@ services:
   - type: web
     name: cashcast-ai-backend
     runtime: python
+    plan: free
     buildCommand: pip install -r backend/requirements.txt && python -m backend.api.store
     startCommand: uvicorn backend.api.main:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /health
@@ -10,11 +11,9 @@ services:
         value: 3.13.5
       - key: ENVIRONMENT
         value: production
-      - key: GEMINI_API_KEY
-        sync: false
       - key: GEMINI_MODEL
         value: gemini-2.5-flash
       - key: CORS_ORIGINS
-        value: https://your-frontend.vercel.app
+        value: http://localhost:5173
       - key: DATABASE_PATH
         value: ./data/cashcast_demo.db

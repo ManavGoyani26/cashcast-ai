@@ -4,7 +4,8 @@
 
 CashCast AI is an AI-powered, six-week (42-day) cash weather forecast and interactive what-if simulator for small businesses with lumpy income (default currency: **CAD**).
 
-> **Live Demo:** *Pending deployment (see [Deployment Instructions](#deployment-instructions) below — will be added once published to Vercel & Render).*  
+> **GitHub Repository:** https://github.com/ManavGoyani26/cashcast-ai  
+> **Live Demo:** *Pending Render & Vercel authorization — see [Deployment Instructions](#deployment-instructions) below.*  
 > **Product Brief:** [CashCast_AI_Product_Brief.pdf](docs/CashCast_AI_Product_Brief.pdf) · Editable source: [CashCast_AI_Product_Brief.md](docs/CashCast_AI_Product_Brief.md)  
 > **Independence & Data Notice:** Built as an independent portfolio MVP for Relay Financial's open hiring challenge (not an official Relay Financial product and implies no affiliation). All preloaded businesses are **synthetic demonstration datasets** in CAD.
 
