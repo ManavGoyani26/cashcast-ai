@@ -1,0 +1,3 @@
+id,date,description,amount,category,counterparty,is_recurring,transaction_type
+TX-1001,2026-11-15,Client Retainer Payment,8500.00,Client Revenue,MapleLeaf Retail Group,true,income
+TX-1002,2026-11-20,Biweekly Payroll,-4800.00,Payroll,Team Payroll,true,payroll

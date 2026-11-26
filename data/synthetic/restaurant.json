@@ -1,0 +1,5191 @@
+{
+  "profile": {
+    "id": "restaurant",
+    "name": "Bistro Saint-Laurent",
+    "industry": "Restaurant & Hospitality",
+    "description": "45-seat neighbourhood bistro in CAD. Daily POS sales fluctuate sharply between weekdays, weekends, and winter/holiday seasonality alongside tight payroll & supplier cycles.",
+    "currency": "CAD",
+    "as_of_date": "2026-11-25",
+    "opening_cash_balance": 14510.94,
+    "default_minimum_reserve": 5000.0,
+    "is_synthetic": true,
+    "data_source_label": "Synthetic Demonstration Data (CAD)"
+  },
+  "transactions": [
+    {
+      "id": "RS-TX-0482",
+      "date": "2025-10-01",
+      "description": "Commercial Kitchen & Dining Rent",
+      "amount": -5600.0,
+      "category": "Rent & Facilities",
+      "counterparty": "Saint-Laurent Holdings",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "RS-TX-0483",
+      "date": "2025-10-12",
+      "description": "Utilities, Linen & Local Promo",
+      "amount": -1450.0,
+      "category": "Operating & Marketing",
+      "counterparty": "Hydro & Vendors",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "RS-TX-0001",
+      "date": "2025-10-26",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1107.15,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0002",
+      "date": "2025-10-27",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 462.35,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0003",
+      "date": "2025-10-28",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 640.12,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0004",
+      "date": "2025-10-28",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3176.6,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0005",
+      "date": "2025-10-29",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 833.87,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0006",
+      "date": "2025-10-30",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1516.02,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0007",
+      "date": "2025-10-31",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1404.84,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0008",
+      "date": "2025-11-01",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1469.1,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0484",
+      "date": "2025-11-01",
+      "description": "Commercial Kitchen & Dining Rent",
+      "amount": -5600.0,
+      "category": "Rent & Facilities",
+      "counterparty": "Saint-Laurent Holdings",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "RS-TX-0009",
+      "date": "2025-11-02",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 900.13,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0010",
+      "date": "2025-11-03",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 495.08,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0011",
+      "date": "2025-11-04",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 551.44,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0012",
+      "date": "2025-11-04",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3240.45,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0013",
+      "date": "2025-11-05",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 748.59,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0014",
+      "date": "2025-11-06",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1221.24,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0481",
+      "date": "2025-11-06",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0015",
+      "date": "2025-11-07",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 2140.74,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0016",
+      "date": "2025-11-08",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1543.61,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0017",
+      "date": "2025-11-09",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 519.59,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0018",
+      "date": "2025-11-10",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 514.89,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0019",
+      "date": "2025-11-11",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 777.87,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0020",
+      "date": "2025-11-11",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2813.84,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0021",
+      "date": "2025-11-12",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 873.19,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0485",
+      "date": "2025-11-12",
+      "description": "Utilities, Linen & Local Promo",
+      "amount": -1450.0,
+      "category": "Operating & Marketing",
+      "counterparty": "Hydro & Vendors",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "RS-TX-0022",
+      "date": "2025-11-13",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1306.07,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0023",
+      "date": "2025-11-14",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1122.19,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0024",
+      "date": "2025-11-15",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1785.96,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0025",
+      "date": "2025-11-16",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1568.95,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0026",
+      "date": "2025-11-17",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 414.28,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0027",
+      "date": "2025-11-18",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 689.26,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0028",
+      "date": "2025-11-18",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2798.48,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0029",
+      "date": "2025-11-19",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1038.08,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0030",
+      "date": "2025-11-20",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 767.15,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0480",
+      "date": "2025-11-20",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0031",
+      "date": "2025-11-21",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1479.19,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0032",
+      "date": "2025-11-22",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2075.71,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0033",
+      "date": "2025-11-23",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1451.74,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0034",
+      "date": "2025-11-24",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 366.14,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0035",
+      "date": "2025-11-25",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 754.57,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0036",
+      "date": "2025-11-25",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2766.11,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0037",
+      "date": "2025-11-26",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 941.95,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0038",
+      "date": "2025-11-27",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1375.43,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0039",
+      "date": "2025-11-28",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1158.11,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0040",
+      "date": "2025-11-29",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1528.38,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0041",
+      "date": "2025-11-30",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1121.71,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0042",
+      "date": "2025-12-01",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 380.53,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0486",
+      "date": "2025-12-01",
+      "description": "Commercial Kitchen & Dining Rent",
+      "amount": -5600.0,
+      "category": "Rent & Facilities",
+      "counterparty": "Saint-Laurent Holdings",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "RS-TX-0043",
+      "date": "2025-12-02",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 630.29,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0044",
+      "date": "2025-12-02",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3636.08,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0045",
+      "date": "2025-12-03",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1274.12,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0046",
+      "date": "2025-12-04",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1455.33,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0479",
+      "date": "2025-12-04",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0047",
+      "date": "2025-12-05",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1913.99,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0048",
+      "date": "2025-12-06",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2368.78,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0049",
+      "date": "2025-12-07",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1691.31,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0050",
+      "date": "2025-12-08",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 652.3,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0051",
+      "date": "2025-12-09",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 679.98,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0052",
+      "date": "2025-12-09",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3136.62,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0053",
+      "date": "2025-12-10",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1323.82,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0054",
+      "date": "2025-12-11",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 976.25,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0055",
+      "date": "2025-12-12",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 2430.0,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0487",
+      "date": "2025-12-12",
+      "description": "Utilities, Linen & Local Promo",
+      "amount": -1450.0,
+      "category": "Operating & Marketing",
+      "counterparty": "Hydro & Vendors",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "RS-TX-0056",
+      "date": "2025-12-13",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2635.44,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0057",
+      "date": "2025-12-14",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1355.73,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0058",
+      "date": "2025-12-15",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 616.68,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0059",
+      "date": "2025-12-16",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 1024.05,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0060",
+      "date": "2025-12-16",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3583.64,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0061",
+      "date": "2025-12-17",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 981.12,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0062",
+      "date": "2025-12-18",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1581.17,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0478",
+      "date": "2025-12-18",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0063",
+      "date": "2025-12-19",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 2303.29,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0064",
+      "date": "2025-12-20",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2815.35,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0065",
+      "date": "2025-12-21",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1259.21,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0066",
+      "date": "2025-12-22",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 641.48,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0067",
+      "date": "2025-12-23",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 912.92,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0068",
+      "date": "2025-12-23",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -4087.05,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0069",
+      "date": "2025-12-24",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1081.57,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0070",
+      "date": "2025-12-25",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1146.28,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0071",
+      "date": "2025-12-26",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 2204.76,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0072",
+      "date": "2025-12-27",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1636.28,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0073",
+      "date": "2025-12-28",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1266.68,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0074",
+      "date": "2025-12-29",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 585.62,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0075",
+      "date": "2025-12-30",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 1105.98,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0076",
+      "date": "2025-12-30",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3169.7,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0077",
+      "date": "2025-12-31",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1044.88,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0078",
+      "date": "2026-01-01",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 837.75,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0477",
+      "date": "2026-01-01",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0488",
+      "date": "2026-01-01",
+      "description": "Commercial Kitchen & Dining Rent",
+      "amount": -5600.0,
+      "category": "Rent & Facilities",
+      "counterparty": "Saint-Laurent Holdings",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "RS-TX-0079",
+      "date": "2026-01-02",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 859.51,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0080",
+      "date": "2026-01-03",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1618.26,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0081",
+      "date": "2026-01-04",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 886.49,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0082",
+      "date": "2026-01-05",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 368.17,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0083",
+      "date": "2026-01-06",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 607.77,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0084",
+      "date": "2026-01-06",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -1917.83,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0085",
+      "date": "2026-01-07",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 574.09,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0086",
+      "date": "2026-01-08",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1130.9,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0087",
+      "date": "2026-01-09",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1326.11,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0088",
+      "date": "2026-01-10",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1805.33,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0089",
+      "date": "2026-01-11",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1250.47,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0090",
+      "date": "2026-01-12",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 414.89,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0489",
+      "date": "2026-01-12",
+      "description": "Utilities, Linen & Local Promo",
+      "amount": -1450.0,
+      "category": "Operating & Marketing",
+      "counterparty": "Hydro & Vendors",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "RS-TX-0091",
+      "date": "2026-01-13",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 486.42,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0092",
+      "date": "2026-01-13",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3090.31,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0093",
+      "date": "2026-01-14",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 702.88,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0094",
+      "date": "2026-01-15",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 815.33,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0476",
+      "date": "2026-01-15",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0095",
+      "date": "2026-01-16",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1438.51,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0096",
+      "date": "2026-01-17",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1756.67,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0097",
+      "date": "2026-01-18",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1092.22,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0098",
+      "date": "2026-01-19",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 362.71,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0099",
+      "date": "2026-01-20",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 687.16,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0100",
+      "date": "2026-01-20",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2113.5,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0101",
+      "date": "2026-01-21",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 789.49,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0102",
+      "date": "2026-01-22",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 869.59,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0103",
+      "date": "2026-01-23",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1118.78,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0104",
+      "date": "2026-01-24",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1707.14,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0105",
+      "date": "2026-01-25",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1084.81,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0106",
+      "date": "2026-01-26",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 353.46,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0107",
+      "date": "2026-01-27",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 529.19,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0108",
+      "date": "2026-01-27",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2443.54,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0109",
+      "date": "2026-01-28",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 867.96,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0110",
+      "date": "2026-01-29",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1145.21,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0475",
+      "date": "2026-01-29",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0111",
+      "date": "2026-01-30",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1233.27,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0112",
+      "date": "2026-01-31",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1706.22,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0113",
+      "date": "2026-02-01",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1283.07,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0490",
+      "date": "2026-02-01",
+      "description": "Commercial Kitchen & Dining Rent",
+      "amount": -5600.0,
+      "category": "Rent & Facilities",
+      "counterparty": "Saint-Laurent Holdings",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "RS-TX-0114",
+      "date": "2026-02-02",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 341.21,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0115",
+      "date": "2026-02-03",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 629.44,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0116",
+      "date": "2026-02-03",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2040.96,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0117",
+      "date": "2026-02-04",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 784.53,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0118",
+      "date": "2026-02-05",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1108.67,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0119",
+      "date": "2026-02-06",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1540.14,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0120",
+      "date": "2026-02-07",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1913.34,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0121",
+      "date": "2026-02-08",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1099.67,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0122",
+      "date": "2026-02-09",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 336.82,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0123",
+      "date": "2026-02-10",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 634.58,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0124",
+      "date": "2026-02-10",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3156.39,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0125",
+      "date": "2026-02-11",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 626.36,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0126",
+      "date": "2026-02-12",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1374.86,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0474",
+      "date": "2026-02-12",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0491",
+      "date": "2026-02-12",
+      "description": "Utilities, Linen & Local Promo",
+      "amount": -1450.0,
+      "category": "Operating & Marketing",
+      "counterparty": "Hydro & Vendors",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "RS-TX-0127",
+      "date": "2026-02-13",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1437.79,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0128",
+      "date": "2026-02-14",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1614.08,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0129",
+      "date": "2026-02-15",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 907.1,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0130",
+      "date": "2026-02-16",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 534.93,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0131",
+      "date": "2026-02-17",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 278.61,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0132",
+      "date": "2026-02-17",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2792.99,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0133",
+      "date": "2026-02-18",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1011.53,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0134",
+      "date": "2026-02-19",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1012.07,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0135",
+      "date": "2026-02-20",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1530.65,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0136",
+      "date": "2026-02-21",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2236.96,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0137",
+      "date": "2026-02-22",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 837.66,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0138",
+      "date": "2026-02-23",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 485.7,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0139",
+      "date": "2026-02-24",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 543.13,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0140",
+      "date": "2026-02-24",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2598.12,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0141",
+      "date": "2026-02-25",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 983.88,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0142",
+      "date": "2026-02-26",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 855.86,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0473",
+      "date": "2026-02-26",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0143",
+      "date": "2026-02-27",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1555.93,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0144",
+      "date": "2026-02-28",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1332.42,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0145",
+      "date": "2026-03-01",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1189.49,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0492",
+      "date": "2026-03-01",
+      "description": "Commercial Kitchen & Dining Rent",
+      "amount": -5600.0,
+      "category": "Rent & Facilities",
+      "counterparty": "Saint-Laurent Holdings",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "RS-TX-0146",
+      "date": "2026-03-02",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 524.64,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0147",
+      "date": "2026-03-03",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 784.27,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0148",
+      "date": "2026-03-03",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2780.86,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0149",
+      "date": "2026-03-04",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 870.66,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0150",
+      "date": "2026-03-05",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1149.6,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0151",
+      "date": "2026-03-06",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1539.14,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0152",
+      "date": "2026-03-07",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1635.8,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0153",
+      "date": "2026-03-08",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1687.52,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0154",
+      "date": "2026-03-09",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 495.8,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0155",
+      "date": "2026-03-10",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 602.81,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0156",
+      "date": "2026-03-10",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -4107.79,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0157",
+      "date": "2026-03-11",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1021.46,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0158",
+      "date": "2026-03-12",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1021.03,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0472",
+      "date": "2026-03-12",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0493",
+      "date": "2026-03-12",
+      "description": "Utilities, Linen & Local Promo",
+      "amount": -1450.0,
+      "category": "Operating & Marketing",
+      "counterparty": "Hydro & Vendors",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "RS-TX-0159",
+      "date": "2026-03-13",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1701.26,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0160",
+      "date": "2026-03-14",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1721.89,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0161",
+      "date": "2026-03-15",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1494.77,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0162",
+      "date": "2026-03-16",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 586.18,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0163",
+      "date": "2026-03-17",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 504.77,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0164",
+      "date": "2026-03-17",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2483.78,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0165",
+      "date": "2026-03-18",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 916.08,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0166",
+      "date": "2026-03-19",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 928.33,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0167",
+      "date": "2026-03-20",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1589.12,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0168",
+      "date": "2026-03-21",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1819.46,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0169",
+      "date": "2026-03-22",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1506.45,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0170",
+      "date": "2026-03-23",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 597.83,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0171",
+      "date": "2026-03-24",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 847.43,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0172",
+      "date": "2026-03-24",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2531.91,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0173",
+      "date": "2026-03-25",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 858.14,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0174",
+      "date": "2026-03-26",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 991.72,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0471",
+      "date": "2026-03-26",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0175",
+      "date": "2026-03-27",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1686.7,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0176",
+      "date": "2026-03-28",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1897.71,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0177",
+      "date": "2026-03-29",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1174.5,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0178",
+      "date": "2026-03-30",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 547.24,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0179",
+      "date": "2026-03-31",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 757.59,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0180",
+      "date": "2026-03-31",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2648.13,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0181",
+      "date": "2026-04-01",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1084.07,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0494",
+      "date": "2026-04-01",
+      "description": "Commercial Kitchen & Dining Rent",
+      "amount": -5600.0,
+      "category": "Rent & Facilities",
+      "counterparty": "Saint-Laurent Holdings",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "RS-TX-0182",
+      "date": "2026-04-02",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1238.21,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0183",
+      "date": "2026-04-03",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1882.76,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0184",
+      "date": "2026-04-04",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2216.39,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0185",
+      "date": "2026-04-05",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1267.1,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0186",
+      "date": "2026-04-06",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 603.5,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0187",
+      "date": "2026-04-07",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 705.13,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0188",
+      "date": "2026-04-07",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -4086.55,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0189",
+      "date": "2026-04-08",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1157.4,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0190",
+      "date": "2026-04-09",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1447.05,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0470",
+      "date": "2026-04-09",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0191",
+      "date": "2026-04-10",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1513.5,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0192",
+      "date": "2026-04-11",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2135.96,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0193",
+      "date": "2026-04-12",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1089.45,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0495",
+      "date": "2026-04-12",
+      "description": "Utilities, Linen & Local Promo",
+      "amount": -1450.0,
+      "category": "Operating & Marketing",
+      "counterparty": "Hydro & Vendors",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "RS-TX-0194",
+      "date": "2026-04-13",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 441.11,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0195",
+      "date": "2026-04-14",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 872.74,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0196",
+      "date": "2026-04-14",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3796.82,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0197",
+      "date": "2026-04-15",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1049.72,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0198",
+      "date": "2026-04-16",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1349.81,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0199",
+      "date": "2026-04-17",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1508.64,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0200",
+      "date": "2026-04-18",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1222.84,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0201",
+      "date": "2026-04-19",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1774.48,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0202",
+      "date": "2026-04-20",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 394.82,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0203",
+      "date": "2026-04-21",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 681.08,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0204",
+      "date": "2026-04-21",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3142.26,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0205",
+      "date": "2026-04-22",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 621.96,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0206",
+      "date": "2026-04-23",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 844.58,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0469",
+      "date": "2026-04-23",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0207",
+      "date": "2026-04-24",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1775.05,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0208",
+      "date": "2026-04-25",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1606.7,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0209",
+      "date": "2026-04-26",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1240.52,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0210",
+      "date": "2026-04-27",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 580.82,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0211",
+      "date": "2026-04-28",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 788.76,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0212",
+      "date": "2026-04-28",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3120.53,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0213",
+      "date": "2026-04-29",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1027.69,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0214",
+      "date": "2026-04-30",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 804.83,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0215",
+      "date": "2026-05-01",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1807.42,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0496",
+      "date": "2026-05-01",
+      "description": "Commercial Kitchen & Dining Rent",
+      "amount": -5600.0,
+      "category": "Rent & Facilities",
+      "counterparty": "Saint-Laurent Holdings",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "RS-TX-0216",
+      "date": "2026-05-02",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 3113.35,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0217",
+      "date": "2026-05-03",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1769.82,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0218",
+      "date": "2026-05-04",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 546.07,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0219",
+      "date": "2026-05-05",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 601.63,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0220",
+      "date": "2026-05-05",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3367.34,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0221",
+      "date": "2026-05-06",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1174.35,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0222",
+      "date": "2026-05-07",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1084.6,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0468",
+      "date": "2026-05-07",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0223",
+      "date": "2026-05-08",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 2587.88,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0224",
+      "date": "2026-05-09",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1854.45,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0225",
+      "date": "2026-05-10",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1365.64,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0226",
+      "date": "2026-05-11",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 555.03,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0227",
+      "date": "2026-05-12",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 930.92,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0228",
+      "date": "2026-05-12",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3434.24,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0497",
+      "date": "2026-05-12",
+      "description": "Utilities, Linen & Local Promo",
+      "amount": -1450.0,
+      "category": "Operating & Marketing",
+      "counterparty": "Hydro & Vendors",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "RS-TX-0229",
+      "date": "2026-05-13",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1608.34,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0230",
+      "date": "2026-05-14",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 954.14,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0231",
+      "date": "2026-05-15",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 2189.4,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0232",
+      "date": "2026-05-16",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2437.55,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0233",
+      "date": "2026-05-17",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1093.24,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0234",
+      "date": "2026-05-18",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 519.7,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0235",
+      "date": "2026-05-19",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 695.34,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0236",
+      "date": "2026-05-19",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3092.27,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0237",
+      "date": "2026-05-20",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1093.52,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0238",
+      "date": "2026-05-21",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1636.82,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0467",
+      "date": "2026-05-21",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0239",
+      "date": "2026-05-22",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1673.38,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0240",
+      "date": "2026-05-23",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2377.11,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0241",
+      "date": "2026-05-24",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1376.06,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0242",
+      "date": "2026-05-25",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 398.0,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0243",
+      "date": "2026-05-26",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 782.25,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0244",
+      "date": "2026-05-26",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3426.04,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0245",
+      "date": "2026-05-27",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1523.9,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0246",
+      "date": "2026-05-28",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1356.99,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0247",
+      "date": "2026-05-29",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1844.63,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0248",
+      "date": "2026-05-30",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2378.49,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0249",
+      "date": "2026-05-31",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1717.11,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0250",
+      "date": "2026-06-01",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 622.13,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0498",
+      "date": "2026-06-01",
+      "description": "Commercial Kitchen & Dining Rent",
+      "amount": -5600.0,
+      "category": "Rent & Facilities",
+      "counterparty": "Saint-Laurent Holdings",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "RS-TX-0251",
+      "date": "2026-06-02",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 1036.26,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0252",
+      "date": "2026-06-02",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2849.43,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0253",
+      "date": "2026-06-03",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 975.09,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0254",
+      "date": "2026-06-04",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1176.11,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0466",
+      "date": "2026-06-04",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0255",
+      "date": "2026-06-05",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 2058.39,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0256",
+      "date": "2026-06-06",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2383.38,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0257",
+      "date": "2026-06-07",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1669.26,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0258",
+      "date": "2026-06-08",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 602.77,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0259",
+      "date": "2026-06-09",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 939.18,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0260",
+      "date": "2026-06-09",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3647.44,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0261",
+      "date": "2026-06-10",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1283.84,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0262",
+      "date": "2026-06-11",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1363.16,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0263",
+      "date": "2026-06-12",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1511.74,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0499",
+      "date": "2026-06-12",
+      "description": "Utilities, Linen & Local Promo",
+      "amount": -1450.0,
+      "category": "Operating & Marketing",
+      "counterparty": "Hydro & Vendors",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "RS-TX-0264",
+      "date": "2026-06-13",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2768.31,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0265",
+      "date": "2026-06-14",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1456.3,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0266",
+      "date": "2026-06-15",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 724.78,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0267",
+      "date": "2026-06-16",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 907.23,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0268",
+      "date": "2026-06-16",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3677.08,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0269",
+      "date": "2026-06-17",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1058.3,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0270",
+      "date": "2026-06-18",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 982.58,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0465",
+      "date": "2026-06-18",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0271",
+      "date": "2026-06-19",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 2358.41,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0272",
+      "date": "2026-06-20",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 3329.55,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0273",
+      "date": "2026-06-21",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1403.16,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0274",
+      "date": "2026-06-22",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 635.82,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0275",
+      "date": "2026-06-23",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 874.9,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0276",
+      "date": "2026-06-23",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3336.92,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0277",
+      "date": "2026-06-24",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 913.71,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0278",
+      "date": "2026-06-25",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1655.77,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0279",
+      "date": "2026-06-26",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 2390.6,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0280",
+      "date": "2026-06-27",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2074.58,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0281",
+      "date": "2026-06-28",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1814.56,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0282",
+      "date": "2026-06-29",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 547.75,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0283",
+      "date": "2026-06-30",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 801.31,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0284",
+      "date": "2026-06-30",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3563.07,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0285",
+      "date": "2026-07-01",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1490.24,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0500",
+      "date": "2026-07-01",
+      "description": "Commercial Kitchen & Dining Rent",
+      "amount": -5600.0,
+      "category": "Rent & Facilities",
+      "counterparty": "Saint-Laurent Holdings",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "RS-TX-0286",
+      "date": "2026-07-02",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1614.83,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0464",
+      "date": "2026-07-02",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0287",
+      "date": "2026-07-03",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1978.26,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0288",
+      "date": "2026-07-04",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2945.59,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0289",
+      "date": "2026-07-05",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1829.39,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0290",
+      "date": "2026-07-06",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 591.9,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0291",
+      "date": "2026-07-07",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 624.69,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0292",
+      "date": "2026-07-07",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3511.89,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0293",
+      "date": "2026-07-08",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 970.86,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0294",
+      "date": "2026-07-09",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1559.38,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0295",
+      "date": "2026-07-10",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 2252.58,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0296",
+      "date": "2026-07-11",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2781.21,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0297",
+      "date": "2026-07-12",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1360.04,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0501",
+      "date": "2026-07-12",
+      "description": "Utilities, Linen & Local Promo",
+      "amount": -1450.0,
+      "category": "Operating & Marketing",
+      "counterparty": "Hydro & Vendors",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "RS-TX-0298",
+      "date": "2026-07-13",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 550.41,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0299",
+      "date": "2026-07-14",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 1398.25,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0300",
+      "date": "2026-07-14",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -4229.96,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0301",
+      "date": "2026-07-15",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1628.88,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0302",
+      "date": "2026-07-16",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1565.15,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0463",
+      "date": "2026-07-16",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0303",
+      "date": "2026-07-17",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 2212.42,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0304",
+      "date": "2026-07-18",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2374.93,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0305",
+      "date": "2026-07-19",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1815.68,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0306",
+      "date": "2026-07-20",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 935.17,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0307",
+      "date": "2026-07-21",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 955.87,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0308",
+      "date": "2026-07-21",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3903.28,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0309",
+      "date": "2026-07-22",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1261.56,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0310",
+      "date": "2026-07-23",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1137.45,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0311",
+      "date": "2026-07-24",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 2042.26,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0312",
+      "date": "2026-07-25",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2335.17,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0313",
+      "date": "2026-07-26",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1740.41,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0314",
+      "date": "2026-07-27",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 727.18,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0315",
+      "date": "2026-07-28",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 1173.52,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0316",
+      "date": "2026-07-28",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3966.61,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0317",
+      "date": "2026-07-29",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1364.06,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0318",
+      "date": "2026-07-30",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1543.83,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0462",
+      "date": "2026-07-30",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0319",
+      "date": "2026-07-31",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1938.31,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0320",
+      "date": "2026-08-01",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1614.94,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0502",
+      "date": "2026-08-01",
+      "description": "Commercial Kitchen & Dining Rent",
+      "amount": -5600.0,
+      "category": "Rent & Facilities",
+      "counterparty": "Saint-Laurent Holdings",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "RS-TX-0321",
+      "date": "2026-08-02",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1750.75,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0322",
+      "date": "2026-08-03",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 587.47,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0323",
+      "date": "2026-08-04",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 939.04,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0324",
+      "date": "2026-08-04",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -4038.2,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0325",
+      "date": "2026-08-05",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1114.57,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0326",
+      "date": "2026-08-06",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1608.0,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0327",
+      "date": "2026-08-07",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 2373.81,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0328",
+      "date": "2026-08-08",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2859.14,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0329",
+      "date": "2026-08-09",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1671.15,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0330",
+      "date": "2026-08-10",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 466.3,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0331",
+      "date": "2026-08-11",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 848.12,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0332",
+      "date": "2026-08-11",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -4287.32,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0333",
+      "date": "2026-08-12",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1260.29,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0503",
+      "date": "2026-08-12",
+      "description": "Utilities, Linen & Local Promo",
+      "amount": -1450.0,
+      "category": "Operating & Marketing",
+      "counterparty": "Hydro & Vendors",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "RS-TX-0334",
+      "date": "2026-08-13",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1757.57,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0461",
+      "date": "2026-08-13",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0335",
+      "date": "2026-08-14",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 2975.06,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0336",
+      "date": "2026-08-15",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2883.6,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0337",
+      "date": "2026-08-16",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1622.5,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0338",
+      "date": "2026-08-17",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 718.29,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0339",
+      "date": "2026-08-18",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 813.46,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0340",
+      "date": "2026-08-18",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -4526.22,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0341",
+      "date": "2026-08-19",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1244.65,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0342",
+      "date": "2026-08-20",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1161.63,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0343",
+      "date": "2026-08-21",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 2547.29,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0344",
+      "date": "2026-08-22",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2472.01,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0345",
+      "date": "2026-08-23",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1968.08,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0346",
+      "date": "2026-08-24",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 619.22,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0347",
+      "date": "2026-08-25",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 944.12,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0348",
+      "date": "2026-08-25",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -4130.48,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0349",
+      "date": "2026-08-26",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1567.65,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0350",
+      "date": "2026-08-27",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1171.25,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0460",
+      "date": "2026-08-27",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0351",
+      "date": "2026-08-28",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 2025.84,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0352",
+      "date": "2026-08-29",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2432.67,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0353",
+      "date": "2026-08-30",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1702.2,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0354",
+      "date": "2026-08-31",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 461.98,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0355",
+      "date": "2026-09-01",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 772.84,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0356",
+      "date": "2026-09-01",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3435.28,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0504",
+      "date": "2026-09-01",
+      "description": "Commercial Kitchen & Dining Rent",
+      "amount": -5600.0,
+      "category": "Rent & Facilities",
+      "counterparty": "Saint-Laurent Holdings",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "RS-TX-0357",
+      "date": "2026-09-02",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 956.05,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0358",
+      "date": "2026-09-03",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1355.78,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0359",
+      "date": "2026-09-04",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1585.71,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0360",
+      "date": "2026-09-05",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2394.09,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0361",
+      "date": "2026-09-06",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1480.03,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0362",
+      "date": "2026-09-07",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 507.51,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0363",
+      "date": "2026-09-08",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 827.59,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0364",
+      "date": "2026-09-08",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3525.35,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0365",
+      "date": "2026-09-09",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 732.92,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0366",
+      "date": "2026-09-10",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1309.92,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0459",
+      "date": "2026-09-10",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0367",
+      "date": "2026-09-11",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1329.57,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0368",
+      "date": "2026-09-12",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2531.48,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0505",
+      "date": "2026-09-12",
+      "description": "Utilities, Linen & Local Promo",
+      "amount": -1450.0,
+      "category": "Operating & Marketing",
+      "counterparty": "Hydro & Vendors",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "RS-TX-0369",
+      "date": "2026-09-13",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1614.91,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0370",
+      "date": "2026-09-14",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 436.97,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0371",
+      "date": "2026-09-15",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 924.52,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0372",
+      "date": "2026-09-15",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3423.07,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0373",
+      "date": "2026-09-16",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1003.4,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0374",
+      "date": "2026-09-17",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1301.74,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0375",
+      "date": "2026-09-18",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1852.46,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0376",
+      "date": "2026-09-19",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1477.57,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0377",
+      "date": "2026-09-20",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1752.52,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0378",
+      "date": "2026-09-21",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 402.64,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0379",
+      "date": "2026-09-22",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 654.64,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0380",
+      "date": "2026-09-22",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3766.89,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0381",
+      "date": "2026-09-23",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 701.11,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0382",
+      "date": "2026-09-24",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1158.29,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0458",
+      "date": "2026-09-24",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0383",
+      "date": "2026-09-25",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1672.25,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0384",
+      "date": "2026-09-26",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1817.36,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0385",
+      "date": "2026-09-27",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1286.31,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0386",
+      "date": "2026-09-28",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 554.68,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0387",
+      "date": "2026-09-29",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 753.87,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0388",
+      "date": "2026-09-29",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2875.14,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0389",
+      "date": "2026-09-30",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1218.54,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0390",
+      "date": "2026-10-01",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1073.99,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0506",
+      "date": "2026-10-01",
+      "description": "Commercial Kitchen & Dining Rent",
+      "amount": -5600.0,
+      "category": "Rent & Facilities",
+      "counterparty": "Saint-Laurent Holdings",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "RS-TX-0391",
+      "date": "2026-10-02",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1845.49,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0392",
+      "date": "2026-10-03",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1700.4,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0393",
+      "date": "2026-10-04",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1454.19,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0394",
+      "date": "2026-10-05",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 565.69,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0395",
+      "date": "2026-10-06",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 828.0,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0396",
+      "date": "2026-10-06",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2784.18,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0397",
+      "date": "2026-10-07",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1079.19,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0398",
+      "date": "2026-10-08",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1154.51,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0457",
+      "date": "2026-10-08",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0399",
+      "date": "2026-10-09",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1869.79,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0400",
+      "date": "2026-10-10",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2099.69,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0401",
+      "date": "2026-10-11",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1387.7,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0402",
+      "date": "2026-10-12",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 489.88,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0507",
+      "date": "2026-10-12",
+      "description": "Utilities, Linen & Local Promo",
+      "amount": -1450.0,
+      "category": "Operating & Marketing",
+      "counterparty": "Hydro & Vendors",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "RS-TX-0403",
+      "date": "2026-10-13",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 581.38,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0404",
+      "date": "2026-10-13",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -3424.55,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0405",
+      "date": "2026-10-14",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1130.12,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0406",
+      "date": "2026-10-15",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 808.64,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0407",
+      "date": "2026-10-16",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1703.33,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0408",
+      "date": "2026-10-17",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2015.22,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0409",
+      "date": "2026-10-18",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1123.12,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0410",
+      "date": "2026-10-19",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 571.48,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0411",
+      "date": "2026-10-20",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 699.25,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0412",
+      "date": "2026-10-20",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2695.19,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0413",
+      "date": "2026-10-21",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 890.48,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0414",
+      "date": "2026-10-22",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1020.87,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0456",
+      "date": "2026-10-22",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0415",
+      "date": "2026-10-23",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1777.66,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0416",
+      "date": "2026-10-24",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2240.25,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0417",
+      "date": "2026-10-25",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1316.83,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0418",
+      "date": "2026-10-26",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 244.65,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0419",
+      "date": "2026-10-27",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 939.79,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0420",
+      "date": "2026-10-27",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2929.19,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0421",
+      "date": "2026-10-28",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 913.31,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0422",
+      "date": "2026-10-29",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1276.77,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0423",
+      "date": "2026-10-30",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1384.71,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0424",
+      "date": "2026-10-31",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2540.42,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0425",
+      "date": "2026-11-01",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 877.82,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0508",
+      "date": "2026-11-01",
+      "description": "Commercial Kitchen & Dining Rent",
+      "amount": -5600.0,
+      "category": "Rent & Facilities",
+      "counterparty": "Saint-Laurent Holdings",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "RS-TX-0426",
+      "date": "2026-11-02",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 443.6,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0427",
+      "date": "2026-11-03",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 784.62,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0428",
+      "date": "2026-11-03",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2882.27,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0429",
+      "date": "2026-11-04",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 828.26,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0430",
+      "date": "2026-11-05",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1201.01,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0455",
+      "date": "2026-11-05",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0431",
+      "date": "2026-11-06",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1839.88,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0432",
+      "date": "2026-11-07",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 2294.3,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0433",
+      "date": "2026-11-08",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1212.9,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0434",
+      "date": "2026-11-09",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 340.51,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0435",
+      "date": "2026-11-10",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 703.04,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0436",
+      "date": "2026-11-10",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2968.89,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0437",
+      "date": "2026-11-11",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 714.76,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0438",
+      "date": "2026-11-12",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1201.33,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0509",
+      "date": "2026-11-12",
+      "description": "Utilities, Linen & Local Promo",
+      "amount": -1450.0,
+      "category": "Operating & Marketing",
+      "counterparty": "Hydro & Vendors",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "RS-TX-0439",
+      "date": "2026-11-13",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1902.66,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0440",
+      "date": "2026-11-14",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1724.31,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0441",
+      "date": "2026-11-15",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 1435.49,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0442",
+      "date": "2026-11-16",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 618.54,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0443",
+      "date": "2026-11-17",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 841.09,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0444",
+      "date": "2026-11-17",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2448.95,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0445",
+      "date": "2026-11-18",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 1040.79,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0446",
+      "date": "2026-11-19",
+      "description": "Daily POS Sales (Thu)",
+      "amount": 1089.45,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0454",
+      "date": "2026-11-19",
+      "description": "Biweekly Kitchen & FOH Payroll",
+      "amount": -7850.0,
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "RS-TX-0447",
+      "date": "2026-11-20",
+      "description": "Daily POS Sales (Fri)",
+      "amount": 1671.3,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0448",
+      "date": "2026-11-21",
+      "description": "Daily POS Sales (Sat)",
+      "amount": 1500.12,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0449",
+      "date": "2026-11-22",
+      "description": "Daily POS Sales (Sun)",
+      "amount": 954.17,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0450",
+      "date": "2026-11-23",
+      "description": "Daily POS Sales (Mon)",
+      "amount": 401.32,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0451",
+      "date": "2026-11-24",
+      "description": "Daily POS Sales (Tue)",
+      "amount": 682.75,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "RS-TX-0452",
+      "date": "2026-11-24",
+      "description": "Weekly Food & Beverage Suppliers",
+      "amount": -2896.31,
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_recurring": true,
+      "transaction_type": "supplier"
+    },
+    {
+      "id": "RS-TX-0453",
+      "date": "2026-11-25",
+      "description": "Daily POS Sales (Wed)",
+      "amount": 972.98,
+      "category": "POS Sales",
+      "counterparty": "Walk-in & Delivery Guests",
+      "is_recurring": false,
+      "transaction_type": "income"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "RS-INV-001",
+      "client_name": "Atelier Nord Corporate",
+      "issue_date": "2026-09-24",
+      "due_date": "2026-10-08",
+      "amount": 3400.0,
+      "status": "paid",
+      "paid_date": "2026-10-15",
+      "payment_terms_days": 14,
+      "is_biggest_client": true
+    },
+    {
+      "id": "RS-INV-002",
+      "client_name": "Montreal Design Week",
+      "issue_date": "2026-08-07",
+      "due_date": "2026-08-21",
+      "amount": 2900.0,
+      "status": "paid",
+      "paid_date": "2026-08-24",
+      "payment_terms_days": 14,
+      "is_biggest_client": false
+    },
+    {
+      "id": "RS-INV-003",
+      "client_name": "Atelier Nord Holiday Catering",
+      "issue_date": "2026-11-20",
+      "due_date": "2026-12-05",
+      "amount": 3600.0,
+      "status": "open",
+      "paid_date": null,
+      "payment_terms_days": 15,
+      "is_biggest_client": true
+    }
+  ],
+  "recurring_items": [
+    {
+      "id": "RS-REC-01",
+      "name": "Commercial Rent",
+      "direction": "outflow",
+      "amount": 5600.0,
+      "cadence": "monthly",
+      "next_date": "2026-12-01",
+      "category": "Rent & Facilities",
+      "counterparty": "Saint-Laurent Holdings",
+      "is_discretionary": false,
+      "confidence": 1.0
+    },
+    {
+      "id": "RS-REC-02",
+      "name": "Biweekly Kitchen & FOH Payroll",
+      "direction": "outflow",
+      "amount": 7850.0,
+      "cadence": "biweekly",
+      "next_date": "2026-12-03",
+      "category": "Payroll",
+      "counterparty": "Bistro Staff Payroll",
+      "is_discretionary": false,
+      "confidence": 1.0
+    },
+    {
+      "id": "RS-REC-03",
+      "name": "Weekly Food & Beverage Suppliers",
+      "direction": "outflow",
+      "amount": 3150.0,
+      "cadence": "weekly",
+      "next_date": "2026-12-01",
+      "category": "Food & Beverage COGS",
+      "counterparty": "Sysco & Local Farms",
+      "is_discretionary": false,
+      "confidence": 0.95
+    },
+    {
+      "id": "RS-REC-04",
+      "name": "Local Marketing, Decor & Promo",
+      "direction": "outflow",
+      "amount": 950.0,
+      "cadence": "monthly",
+      "next_date": "2026-12-12",
+      "category": "Discretionary Marketing",
+      "counterparty": "Local Media & Decor",
+      "is_discretionary": true,
+      "confidence": 1.0
+    }
+  ]
+}

@@ -1,0 +1,1163 @@
+{
+  "profile": {
+    "id": "contractor",
+    "name": "Alex Chen Consulting",
+    "industry": "Independent Contractor",
+    "description": "Solo product & data engineering contractor in CAD. Lumpy milestone billing with ~58% concentration in FinEdge Corp and quarterly corporate tax obligations.",
+    "currency": "CAD",
+    "as_of_date": "2026-11-25",
+    "opening_cash_balance": 16322.23,
+    "default_minimum_reserve": 4000.0,
+    "is_synthetic": true,
+    "data_source_label": "Synthetic Demonstration Data (CAD)"
+  },
+  "transactions": [
+    {
+      "id": "CT-TX-0052",
+      "date": "2025-10-01",
+      "description": "Co-working & Office Lease",
+      "amount": -950.0,
+      "category": "Rent & Workspace",
+      "counterparty": "Spaces Co-working",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "CT-TX-0053",
+      "date": "2025-10-08",
+      "description": "Cloud Compute, AI & Dev Tools",
+      "amount": -540.0,
+      "category": "Software & Discretionary",
+      "counterparty": "Cloud & SaaS",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "CT-TX-0054",
+      "date": "2025-11-01",
+      "description": "Co-working & Office Lease",
+      "amount": -950.0,
+      "category": "Rent & Workspace",
+      "counterparty": "Spaces Co-working",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "CT-TX-0001",
+      "date": "2025-11-04",
+      "description": "Milestone payment - FinEdge Corp (CT-INV-001)",
+      "amount": 7720.96,
+      "category": "Consulting Fees",
+      "counterparty": "FinEdge Corp",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0051",
+      "date": "2025-11-05",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0055",
+      "date": "2025-11-08",
+      "description": "Cloud Compute, AI & Dev Tools",
+      "amount": -540.0,
+      "category": "Software & Discretionary",
+      "counterparty": "Cloud & SaaS",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "CT-TX-0050",
+      "date": "2025-11-19",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0002",
+      "date": "2025-11-26",
+      "description": "Milestone payment - CivicData Labs (CT-INV-002)",
+      "amount": 3788.85,
+      "category": "Consulting Fees",
+      "counterparty": "CivicData Labs",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0056",
+      "date": "2025-12-01",
+      "description": "Co-working & Office Lease",
+      "amount": -950.0,
+      "category": "Rent & Workspace",
+      "counterparty": "Spaces Co-working",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "CT-TX-0049",
+      "date": "2025-12-03",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0057",
+      "date": "2025-12-08",
+      "description": "Cloud Compute, AI & Dev Tools",
+      "amount": -540.0,
+      "category": "Software & Discretionary",
+      "counterparty": "Cloud & SaaS",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "CT-TX-0048",
+      "date": "2025-12-17",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0047",
+      "date": "2025-12-31",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0058",
+      "date": "2026-01-01",
+      "description": "Co-working & Office Lease",
+      "amount": -950.0,
+      "category": "Rent & Workspace",
+      "counterparty": "Spaces Co-working",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "CT-TX-0003",
+      "date": "2026-01-04",
+      "description": "Milestone payment - FinEdge Corp (CT-INV-003)",
+      "amount": 6863.25,
+      "category": "Consulting Fees",
+      "counterparty": "FinEdge Corp",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0059",
+      "date": "2026-01-08",
+      "description": "Cloud Compute, AI & Dev Tools",
+      "amount": -540.0,
+      "category": "Software & Discretionary",
+      "counterparty": "Cloud & SaaS",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "CT-TX-0046",
+      "date": "2026-01-14",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0045",
+      "date": "2026-01-28",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0060",
+      "date": "2026-02-01",
+      "description": "Co-working & Office Lease",
+      "amount": -950.0,
+      "category": "Rent & Workspace",
+      "counterparty": "Spaces Co-working",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "CT-TX-0005",
+      "date": "2026-02-03",
+      "description": "Milestone payment - CivicData Labs (CT-INV-005)",
+      "amount": 2967.05,
+      "category": "Consulting Fees",
+      "counterparty": "CivicData Labs",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0061",
+      "date": "2026-02-08",
+      "description": "Cloud Compute, AI & Dev Tools",
+      "amount": -540.0,
+      "category": "Software & Discretionary",
+      "counterparty": "Cloud & SaaS",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "CT-TX-0006",
+      "date": "2026-02-10",
+      "description": "Milestone payment - Boreal Energy (CT-INV-006)",
+      "amount": 4412.52,
+      "category": "Consulting Fees",
+      "counterparty": "Boreal Energy",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0044",
+      "date": "2026-02-11",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0004",
+      "date": "2026-02-21",
+      "description": "Milestone payment - FinEdge Corp (CT-INV-004)",
+      "amount": 7423.8,
+      "category": "Consulting Fees",
+      "counterparty": "FinEdge Corp",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0043",
+      "date": "2026-02-25",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0007",
+      "date": "2026-03-01",
+      "description": "Milestone payment - FinEdge Corp (CT-INV-007)",
+      "amount": 7045.57,
+      "category": "Consulting Fees",
+      "counterparty": "FinEdge Corp",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0062",
+      "date": "2026-03-01",
+      "description": "Co-working & Office Lease",
+      "amount": -950.0,
+      "category": "Rent & Workspace",
+      "counterparty": "Spaces Co-working",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "CT-TX-0009",
+      "date": "2026-03-06",
+      "description": "Milestone payment - Boreal Energy (CT-INV-009)",
+      "amount": 3224.9,
+      "category": "Consulting Fees",
+      "counterparty": "Boreal Energy",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0063",
+      "date": "2026-03-08",
+      "description": "Cloud Compute, AI & Dev Tools",
+      "amount": -540.0,
+      "category": "Software & Discretionary",
+      "counterparty": "Cloud & SaaS",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "CT-TX-0008",
+      "date": "2026-03-10",
+      "description": "Milestone payment - CivicData Labs (CT-INV-008)",
+      "amount": 3318.61,
+      "category": "Consulting Fees",
+      "counterparty": "CivicData Labs",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0042",
+      "date": "2026-03-11",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0064",
+      "date": "2026-03-20",
+      "description": "Quarterly Corporate Tax Installment",
+      "amount": -4500.0,
+      "category": "Taxes",
+      "counterparty": "CRA",
+      "is_recurring": true,
+      "transaction_type": "tax"
+    },
+    {
+      "id": "CT-TX-0041",
+      "date": "2026-03-25",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0065",
+      "date": "2026-04-01",
+      "description": "Co-working & Office Lease",
+      "amount": -950.0,
+      "category": "Rent & Workspace",
+      "counterparty": "Spaces Co-working",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "CT-TX-0040",
+      "date": "2026-04-08",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0066",
+      "date": "2026-04-08",
+      "description": "Cloud Compute, AI & Dev Tools",
+      "amount": -540.0,
+      "category": "Software & Discretionary",
+      "counterparty": "Cloud & SaaS",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "CT-TX-0011",
+      "date": "2026-04-10",
+      "description": "Milestone payment - CivicData Labs (CT-INV-011)",
+      "amount": 3431.9,
+      "category": "Consulting Fees",
+      "counterparty": "CivicData Labs",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0012",
+      "date": "2026-04-16",
+      "description": "Milestone payment - Boreal Energy (CT-INV-012)",
+      "amount": 3893.15,
+      "category": "Consulting Fees",
+      "counterparty": "Boreal Energy",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0010",
+      "date": "2026-04-19",
+      "description": "Milestone payment - FinEdge Corp (CT-INV-010)",
+      "amount": 7244.51,
+      "category": "Consulting Fees",
+      "counterparty": "FinEdge Corp",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0039",
+      "date": "2026-04-22",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0067",
+      "date": "2026-05-01",
+      "description": "Co-working & Office Lease",
+      "amount": -950.0,
+      "category": "Rent & Workspace",
+      "counterparty": "Spaces Co-working",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "CT-TX-0013",
+      "date": "2026-05-03",
+      "description": "Milestone payment - FinEdge Corp (CT-INV-013)",
+      "amount": 7627.62,
+      "category": "Consulting Fees",
+      "counterparty": "FinEdge Corp",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0038",
+      "date": "2026-05-06",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0068",
+      "date": "2026-05-08",
+      "description": "Cloud Compute, AI & Dev Tools",
+      "amount": -540.0,
+      "category": "Software & Discretionary",
+      "counterparty": "Cloud & SaaS",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "CT-TX-0037",
+      "date": "2026-05-20",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0014",
+      "date": "2026-06-01",
+      "description": "Milestone payment - FinEdge Corp (CT-INV-014)",
+      "amount": 6166.99,
+      "category": "Consulting Fees",
+      "counterparty": "FinEdge Corp",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0069",
+      "date": "2026-06-01",
+      "description": "Co-working & Office Lease",
+      "amount": -950.0,
+      "category": "Rent & Workspace",
+      "counterparty": "Spaces Co-working",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "CT-TX-0036",
+      "date": "2026-06-03",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0015",
+      "date": "2026-06-04",
+      "description": "Milestone payment - Boreal Energy (CT-INV-015)",
+      "amount": 3980.02,
+      "category": "Consulting Fees",
+      "counterparty": "Boreal Energy",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0070",
+      "date": "2026-06-08",
+      "description": "Cloud Compute, AI & Dev Tools",
+      "amount": -540.0,
+      "category": "Software & Discretionary",
+      "counterparty": "Cloud & SaaS",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "CT-TX-0035",
+      "date": "2026-06-17",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0071",
+      "date": "2026-06-20",
+      "description": "Quarterly Corporate Tax Installment",
+      "amount": -4500.0,
+      "category": "Taxes",
+      "counterparty": "CRA",
+      "is_recurring": true,
+      "transaction_type": "tax"
+    },
+    {
+      "id": "CT-TX-0034",
+      "date": "2026-07-01",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0072",
+      "date": "2026-07-01",
+      "description": "Co-working & Office Lease",
+      "amount": -950.0,
+      "category": "Rent & Workspace",
+      "counterparty": "Spaces Co-working",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "CT-TX-0073",
+      "date": "2026-07-08",
+      "description": "Cloud Compute, AI & Dev Tools",
+      "amount": -540.0,
+      "category": "Software & Discretionary",
+      "counterparty": "Cloud & SaaS",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "CT-TX-0016",
+      "date": "2026-07-12",
+      "description": "Milestone payment - FinEdge Corp (CT-INV-016)",
+      "amount": 6851.81,
+      "category": "Consulting Fees",
+      "counterparty": "FinEdge Corp",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0017",
+      "date": "2026-07-12",
+      "description": "Milestone payment - Boreal Energy (CT-INV-017)",
+      "amount": 3813.3,
+      "category": "Consulting Fees",
+      "counterparty": "Boreal Energy",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0033",
+      "date": "2026-07-15",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0032",
+      "date": "2026-07-29",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0074",
+      "date": "2026-08-01",
+      "description": "Co-working & Office Lease",
+      "amount": -950.0,
+      "category": "Rent & Workspace",
+      "counterparty": "Spaces Co-working",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "CT-TX-0018",
+      "date": "2026-08-02",
+      "description": "Milestone payment - CivicData Labs (CT-INV-018)",
+      "amount": 2774.25,
+      "category": "Consulting Fees",
+      "counterparty": "CivicData Labs",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0075",
+      "date": "2026-08-08",
+      "description": "Cloud Compute, AI & Dev Tools",
+      "amount": -540.0,
+      "category": "Software & Discretionary",
+      "counterparty": "Cloud & SaaS",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "CT-TX-0031",
+      "date": "2026-08-12",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0030",
+      "date": "2026-08-26",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0019",
+      "date": "2026-08-27",
+      "description": "Milestone payment - FinEdge Corp (CT-INV-019)",
+      "amount": 7580.17,
+      "category": "Consulting Fees",
+      "counterparty": "FinEdge Corp",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0076",
+      "date": "2026-09-01",
+      "description": "Co-working & Office Lease",
+      "amount": -950.0,
+      "category": "Rent & Workspace",
+      "counterparty": "Spaces Co-working",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "CT-TX-0077",
+      "date": "2026-09-08",
+      "description": "Cloud Compute, AI & Dev Tools",
+      "amount": -540.0,
+      "category": "Software & Discretionary",
+      "counterparty": "Cloud & SaaS",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "CT-TX-0029",
+      "date": "2026-09-09",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0078",
+      "date": "2026-09-20",
+      "description": "Quarterly Corporate Tax Installment",
+      "amount": -4500.0,
+      "category": "Taxes",
+      "counterparty": "CRA",
+      "is_recurring": true,
+      "transaction_type": "tax"
+    },
+    {
+      "id": "CT-TX-0028",
+      "date": "2026-09-23",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0079",
+      "date": "2026-10-01",
+      "description": "Co-working & Office Lease",
+      "amount": -950.0,
+      "category": "Rent & Workspace",
+      "counterparty": "Spaces Co-working",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "CT-TX-0021",
+      "date": "2026-10-05",
+      "description": "Milestone payment - CivicData Labs (CT-INV-021)",
+      "amount": 2869.26,
+      "category": "Consulting Fees",
+      "counterparty": "CivicData Labs",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0027",
+      "date": "2026-10-07",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0080",
+      "date": "2026-10-08",
+      "description": "Cloud Compute, AI & Dev Tools",
+      "amount": -540.0,
+      "category": "Software & Discretionary",
+      "counterparty": "Cloud & SaaS",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "CT-TX-0020",
+      "date": "2026-10-12",
+      "description": "Milestone payment - FinEdge Corp (CT-INV-020)",
+      "amount": 6473.86,
+      "category": "Consulting Fees",
+      "counterparty": "FinEdge Corp",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0026",
+      "date": "2026-10-21",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0022",
+      "date": "2026-11-01",
+      "description": "Milestone payment - Boreal Energy (CT-INV-022)",
+      "amount": 3995.22,
+      "category": "Consulting Fees",
+      "counterparty": "Boreal Energy",
+      "is_recurring": false,
+      "transaction_type": "income"
+    },
+    {
+      "id": "CT-TX-0081",
+      "date": "2026-11-01",
+      "description": "Co-working & Office Lease",
+      "amount": -950.0,
+      "category": "Rent & Workspace",
+      "counterparty": "Spaces Co-working",
+      "is_recurring": true,
+      "transaction_type": "rent"
+    },
+    {
+      "id": "CT-TX-0025",
+      "date": "2026-11-04",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0082",
+      "date": "2026-11-08",
+      "description": "Cloud Compute, AI & Dev Tools",
+      "amount": -540.0,
+      "category": "Software & Discretionary",
+      "counterparty": "Cloud & SaaS",
+      "is_recurring": true,
+      "transaction_type": "discretionary"
+    },
+    {
+      "id": "CT-TX-0024",
+      "date": "2026-11-18",
+      "description": "Owner Salary Draw",
+      "amount": -3200.0,
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_recurring": true,
+      "transaction_type": "payroll"
+    },
+    {
+      "id": "CT-TX-0023",
+      "date": "2026-11-23",
+      "description": "Milestone payment - CivicData Labs (CT-INV-023)",
+      "amount": 2770.2,
+      "category": "Consulting Fees",
+      "counterparty": "CivicData Labs",
+      "is_recurring": false,
+      "transaction_type": "income"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "CT-INV-001",
+      "client_name": "FinEdge Corp",
+      "issue_date": "2025-10-10",
+      "due_date": "2025-10-31",
+      "amount": 7720.96,
+      "status": "paid",
+      "paid_date": "2025-11-04",
+      "payment_terms_days": 21,
+      "is_biggest_client": true
+    },
+    {
+      "id": "CT-INV-002",
+      "client_name": "CivicData Labs",
+      "issue_date": "2025-11-10",
+      "due_date": "2025-11-25",
+      "amount": 3788.85,
+      "status": "paid",
+      "paid_date": "2025-11-26",
+      "payment_terms_days": 15,
+      "is_biggest_client": false
+    },
+    {
+      "id": "CT-INV-003",
+      "client_name": "FinEdge Corp",
+      "issue_date": "2025-12-10",
+      "due_date": "2025-12-31",
+      "amount": 6863.25,
+      "status": "paid",
+      "paid_date": "2026-01-04",
+      "payment_terms_days": 21,
+      "is_biggest_client": true
+    },
+    {
+      "id": "CT-INV-004",
+      "client_name": "FinEdge Corp",
+      "issue_date": "2026-01-13",
+      "due_date": "2026-02-03",
+      "amount": 7423.8,
+      "status": "paid",
+      "paid_date": "2026-02-21",
+      "payment_terms_days": 21,
+      "is_biggest_client": true
+    },
+    {
+      "id": "CT-INV-005",
+      "client_name": "CivicData Labs",
+      "issue_date": "2026-01-16",
+      "due_date": "2026-01-31",
+      "amount": 2967.05,
+      "status": "paid",
+      "paid_date": "2026-02-03",
+      "payment_terms_days": 15,
+      "is_biggest_client": false
+    },
+    {
+      "id": "CT-INV-006",
+      "client_name": "Boreal Energy",
+      "issue_date": "2026-01-12",
+      "due_date": "2026-01-27",
+      "amount": 4412.52,
+      "status": "paid",
+      "paid_date": "2026-02-10",
+      "payment_terms_days": 15,
+      "is_biggest_client": false
+    },
+    {
+      "id": "CT-INV-007",
+      "client_name": "FinEdge Corp",
+      "issue_date": "2026-02-05",
+      "due_date": "2026-02-26",
+      "amount": 7045.57,
+      "status": "paid",
+      "paid_date": "2026-03-01",
+      "payment_terms_days": 21,
+      "is_biggest_client": true
+    },
+    {
+      "id": "CT-INV-008",
+      "client_name": "CivicData Labs",
+      "issue_date": "2026-02-20",
+      "due_date": "2026-03-07",
+      "amount": 3318.61,
+      "status": "paid",
+      "paid_date": "2026-03-10",
+      "payment_terms_days": 15,
+      "is_biggest_client": false
+    },
+    {
+      "id": "CT-INV-009",
+      "client_name": "Boreal Energy",
+      "issue_date": "2026-02-06",
+      "due_date": "2026-02-21",
+      "amount": 3224.9,
+      "status": "paid",
+      "paid_date": "2026-03-06",
+      "payment_terms_days": 15,
+      "is_biggest_client": false
+    },
+    {
+      "id": "CT-INV-010",
+      "client_name": "FinEdge Corp",
+      "issue_date": "2026-03-12",
+      "due_date": "2026-04-02",
+      "amount": 7244.51,
+      "status": "paid",
+      "paid_date": "2026-04-19",
+      "payment_terms_days": 21,
+      "is_biggest_client": true
+    },
+    {
+      "id": "CT-INV-011",
+      "client_name": "CivicData Labs",
+      "issue_date": "2026-03-17",
+      "due_date": "2026-04-01",
+      "amount": 3431.9,
+      "status": "paid",
+      "paid_date": "2026-04-10",
+      "payment_terms_days": 15,
+      "is_biggest_client": false
+    },
+    {
+      "id": "CT-INV-012",
+      "client_name": "Boreal Energy",
+      "issue_date": "2026-03-10",
+      "due_date": "2026-03-25",
+      "amount": 3893.15,
+      "status": "paid",
+      "paid_date": "2026-04-16",
+      "payment_terms_days": 15,
+      "is_biggest_client": false
+    },
+    {
+      "id": "CT-INV-013",
+      "client_name": "FinEdge Corp",
+      "issue_date": "2026-04-05",
+      "due_date": "2026-04-26",
+      "amount": 7627.62,
+      "status": "paid",
+      "paid_date": "2026-05-03",
+      "payment_terms_days": 21,
+      "is_biggest_client": true
+    },
+    {
+      "id": "CT-INV-014",
+      "client_name": "FinEdge Corp",
+      "issue_date": "2026-05-06",
+      "due_date": "2026-05-27",
+      "amount": 6166.99,
+      "status": "paid",
+      "paid_date": "2026-06-01",
+      "payment_terms_days": 21,
+      "is_biggest_client": true
+    },
+    {
+      "id": "CT-INV-015",
+      "client_name": "Boreal Energy",
+      "issue_date": "2026-05-07",
+      "due_date": "2026-05-22",
+      "amount": 3980.02,
+      "status": "paid",
+      "paid_date": "2026-06-04",
+      "payment_terms_days": 15,
+      "is_biggest_client": false
+    },
+    {
+      "id": "CT-INV-016",
+      "client_name": "FinEdge Corp",
+      "issue_date": "2026-06-15",
+      "due_date": "2026-07-06",
+      "amount": 6851.81,
+      "status": "paid",
+      "paid_date": "2026-07-12",
+      "payment_terms_days": 21,
+      "is_biggest_client": true
+    },
+    {
+      "id": "CT-INV-017",
+      "client_name": "Boreal Energy",
+      "issue_date": "2026-06-12",
+      "due_date": "2026-06-27",
+      "amount": 3813.3,
+      "status": "paid",
+      "paid_date": "2026-07-12",
+      "payment_terms_days": 15,
+      "is_biggest_client": false
+    },
+    {
+      "id": "CT-INV-018",
+      "client_name": "CivicData Labs",
+      "issue_date": "2026-07-16",
+      "due_date": "2026-07-31",
+      "amount": 2774.25,
+      "status": "paid",
+      "paid_date": "2026-08-02",
+      "payment_terms_days": 15,
+      "is_biggest_client": false
+    },
+    {
+      "id": "CT-INV-019",
+      "client_name": "FinEdge Corp",
+      "issue_date": "2026-08-06",
+      "due_date": "2026-08-27",
+      "amount": 7580.17,
+      "status": "paid",
+      "paid_date": "2026-08-27",
+      "payment_terms_days": 21,
+      "is_biggest_client": true
+    },
+    {
+      "id": "CT-INV-020",
+      "client_name": "FinEdge Corp",
+      "issue_date": "2026-09-17",
+      "due_date": "2026-10-08",
+      "amount": 6473.86,
+      "status": "paid",
+      "paid_date": "2026-10-12",
+      "payment_terms_days": 21,
+      "is_biggest_client": true
+    },
+    {
+      "id": "CT-INV-021",
+      "client_name": "CivicData Labs",
+      "issue_date": "2026-09-05",
+      "due_date": "2026-09-20",
+      "amount": 2869.26,
+      "status": "paid",
+      "paid_date": "2026-10-05",
+      "payment_terms_days": 15,
+      "is_biggest_client": false
+    },
+    {
+      "id": "CT-INV-022",
+      "client_name": "Boreal Energy",
+      "issue_date": "2026-10-06",
+      "due_date": "2026-10-21",
+      "amount": 3995.22,
+      "status": "paid",
+      "paid_date": "2026-11-01",
+      "payment_terms_days": 15,
+      "is_biggest_client": false
+    },
+    {
+      "id": "CT-INV-023",
+      "client_name": "CivicData Labs",
+      "issue_date": "2026-11-07",
+      "due_date": "2026-11-22",
+      "amount": 2770.2,
+      "status": "paid",
+      "paid_date": "2026-11-23",
+      "payment_terms_days": 15,
+      "is_biggest_client": false
+    },
+    {
+      "id": "CT-INV-024",
+      "client_name": "FinEdge Corp",
+      "issue_date": "2026-11-19",
+      "due_date": "2026-12-10",
+      "amount": 11500.0,
+      "status": "open",
+      "paid_date": null,
+      "payment_terms_days": 21,
+      "is_biggest_client": true
+    },
+    {
+      "id": "CT-INV-025",
+      "client_name": "CivicData Labs",
+      "issue_date": "2026-11-25",
+      "due_date": "2026-12-22",
+      "amount": 4400.0,
+      "status": "open",
+      "paid_date": null,
+      "payment_terms_days": 27,
+      "is_biggest_client": false
+    }
+  ],
+  "recurring_items": [
+    {
+      "id": "CT-REC-01",
+      "name": "Owner Salary Draw",
+      "direction": "outflow",
+      "amount": 3200.0,
+      "cadence": "biweekly",
+      "next_date": "2026-12-02",
+      "category": "Owner Compensation",
+      "counterparty": "Alex Chen Personal",
+      "is_discretionary": false,
+      "confidence": 1.0
+    },
+    {
+      "id": "CT-REC-02",
+      "name": "Co-working Lease",
+      "direction": "outflow",
+      "amount": 950.0,
+      "cadence": "monthly",
+      "next_date": "2026-12-01",
+      "category": "Rent & Workspace",
+      "counterparty": "Spaces Co-working",
+      "is_discretionary": false,
+      "confidence": 1.0
+    },
+    {
+      "id": "CT-REC-03",
+      "name": "Cloud, SaaS & Conferences (Discretionary)",
+      "direction": "outflow",
+      "amount": 680.0,
+      "cadence": "monthly",
+      "next_date": "2026-12-08",
+      "category": "Software & Discretionary",
+      "counterparty": "Cloud & SaaS",
+      "is_discretionary": true,
+      "confidence": 1.0
+    },
+    {
+      "id": "CT-REC-04",
+      "name": "Quarterly Corporate Tax Installment",
+      "direction": "outflow",
+      "amount": 4600.0,
+      "cadence": "quarterly",
+      "next_date": "2026-12-20",
+      "category": "Taxes",
+      "counterparty": "CRA",
+      "is_discretionary": false,
+      "confidence": 1.0
+    }
+  ]
+}
