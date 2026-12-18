@@ -4,8 +4,8 @@
 
 CashCast AI is an AI-powered, six-week (42-day) cash weather forecast and interactive what-if simulator for small businesses with lumpy income (default currency: **CAD**).
 
+> **Live Demo:** https://cashcast-ai.vercel.app  
 > **GitHub Repository:** https://github.com/ManavGoyani26/cashcast-ai  
-> **Live Demo:** *Pending Render & Vercel authorization — see [Deployment Instructions](#deployment-instructions) below.*  
 > **Product Brief:** [CashCast_AI_Product_Brief.pdf](docs/CashCast_AI_Product_Brief.pdf) · Editable source: [CashCast_AI_Product_Brief.md](docs/CashCast_AI_Product_Brief.md)  
 > **Independence & Data Notice:** Built as an independent portfolio MVP for Relay Financial's open hiring challenge (not an official Relay Financial product and implies no affiliation). All preloaded businesses are **synthetic demonstration datasets** in CAD.
 
@@ -49,7 +49,7 @@ CashCast AI answers three practical questions without requiring financial expert
    - **Hire an employee at \$2,800 biweekly:** Increases 6-week shortfall risk from `62.8%` to `85.4%` (`+22.6 pp`), drops median minimum cash by `-\$5,600` (to `-\$6,850`), and pulls the earliest shortage 11 days earlier (`2026-12-04`).
    - **Lose largest client (`MapleLeaf Retail Group`):** Preserves the already-issued `\$18,500` open collectible invoice while removing future unbilled retainers/projects, shifting 6-week shortfall risk to `70.2%` (`+7.4 pp`) and reducing Day-42 closing cash by `-\$9,456`.
    - **Delay an outstanding invoice by 14 days:** Pushes 6-week shortfall risk to `98.5%` (`+35.7 pp`) and lowers median minimum cash by `-\$6,398` (to `-\$7,648`).
-3. **Compare Businesses & Ask the Copilot:** Switch to **Alex Chen Consulting** (`contractor`) or **Bistro Saint-Laurent** (`restaurant`) in the top dropdown, ask questions in the AI Copilot (runs in `Rule-Based Fallback` mode by default), or click **Reset Demo** anytime to restore the original synthetic state.
+3. **Compare Businesses & Ask the Copilot:** Switch to **Alex Chen Consulting** (`contractor`) or **Bistro Saint-Laurent** (`restaurant`) in the top dropdown, ask questions in the AI Copilot (shows `Gemini Structured` in live production when `GEMINI_API_KEY` is configured on Render, or `Rule-Based Fallback` locally without a key), or click **Reset Demo** anytime to restore the original synthetic state.
 
 ---
 
@@ -181,7 +181,7 @@ Point-in-time backtesting (`backend/forecasting/backtest.py`) freezes data at `a
 1. **Mid-Window Unbilled Invoices (`Northstar Creative Co.`):** Invoices both issued and collected entirely within a future 42-day window are unobservable at `as_of_date`; while stochastic variable expenses and short-cycle unbilled modeling cut agency MAE by 21% and beat naive RMSE, agency P50 MAE remains slightly above naive drift (`$5,912` vs `$5,845`).
 2. **Short History Fallback:** Businesses with `< 10` transactions or `< 3` paid invoices fall back to prior payment-delay assumptions and omit stochastic variable-expense extrapolation.
 3. **Single-Instance Memory Store:** Session overrides and rate-limit buckets are process-local (appropriate for a single Render web service; horizontal scaling would require Redis).
-4. **Live Gemini Verification:** `GEMINI_API_KEY` was not configured locally, so live Gemini network calls were not executed; the `google-genai` integration and rule-based fallback path were verified via automated tests.
+4. **Live Gemini Verification:** Live Gemini structured-output mode (`Gemini Structured`) is active and verified on the deployed Vercel + Render app (`https://cashcast-ai.vercel.app`), restricted strictly to synthetic demonstration sessions; local development without `GEMINI_API_KEY` and any non-synthetic CSV session automatically use the deterministic rule-based fallback.
 
 ---
 
